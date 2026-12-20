@@ -18,7 +18,12 @@
   "quiet": false,
   "summary": false
  },
- "health": {},
+ "health": {
+  "FabrizioRomanoTG": {
+   "since": 1797800056.818867,
+   "err": "HTTPSConnectionPool(host='t.me', port=443): Max retries exceeded with url: /s/FabrizioRomanoTG (Caused by NewConnectionError(\"HTTPSConnection(host='t."
+  }
+ },
  "limit_alert": "2026-11-04",
  "version": 2,
  "topics_on": {
