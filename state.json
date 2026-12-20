@@ -18,7 +18,20 @@
   "quiet": false,
   "summary": false
  },
- "health": {},
+ "health": {
+  "real_madrid": {
+   "since": 1797800353.0486548,
+   "err": "HTTPSConnectionPool(host='t.me', port=443): Max retries exceeded with url: /s/real_madrid (Caused by NewConnectionError(\"HTTPSConnection(host='t.me', "
+  },
+  "themadridzone": {
+   "since": 1797800388.3967042,
+   "err": "HTTPSConnectionPool(host='t.me', port=443): Max retries exceeded with url: /s/themadridzone (Caused by NewConnectionError(\"HTTPSConnection(host='t.me'"
+  },
+  "FabrizioRomanoTG": {
+   "since": 1797800542.5956082,
+   "err": "HTTPSConnectionPool(host='t.me', port=443): Max retries exceeded with url: /s/FabrizioRomanoTG (Caused by NewConnectionError(\"HTTPSConnection(host='t."
+  }
+ },
  "limit_alert": "2026-11-04",
  "version": 2,
  "topics_on": {
