@@ -18,7 +18,16 @@
   "quiet": false,
   "summary": false
  },
- "health": {},
+ "health": {
+  "real_madrid": {
+   "since": 1798383567.6484904,
+   "err": "502 Server Error: Bad Gateway for url: https://t.me/s/real_madrid"
+  },
+  "FabrizioRomanoTG": {
+   "since": 1798383569.0278172,
+   "err": "502 Server Error: Bad Gateway for url: https://t.me/s/FabrizioRomanoTG"
+  }
+ },
  "limit_alert": "2026-11-04",
  "version": 2,
  "topics_on": {
